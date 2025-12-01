@@ -1,0 +1,4 @@
+pkgs_dirs:
+  - /data/gpfs/projects/punim2079/frogrid/.conda/pkgs
+envs_dirs:
+  - /data/gpfs/projects/punim2079/frogrid/.conda/envs

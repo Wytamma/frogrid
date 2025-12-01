@@ -1,0 +1,35 @@
+# This will automatically find all videos matching the pattern and create samples for them
+# Examples:
+#   "/path/to/videos/*.mp4" - all mp4 files in directory
+#   "/path/to/videos/*_segment[0-3].mp4" - segment files 0-3
+#   "/path/to/videos/experiment_*.mp4" - all files starting with experiment_
+video_pattern: "/data/gpfs/projects/punim2079/snakemakeprac/B-SOID/BsoidTraining#*_subsample/*.mp4"
+
+# samples will be automatically generated from video_pattern
+# samples:
+#   "sample_name":
+#     video: "/path/to/video.mp4"
+
+# Optional: drop very tiny segments (in seconds). Set to 0.0 to keep all.
+min_duration_sec: 5
+
+# Optional: split long segments into multiple clips (in seconds). Set to 0.0 to disable.
+max_duration_sec: 10
+
+# Where to write outputs
+outdir: "clips"
+workdir: "work"
+
+# Grid video settings
+grid_cell_size: "320x320"  # Size of each cell in the grid (WxH or single int)
+grid_cols: 0  # Number of columns (0 = auto square-ish)
+
+# Egocentric alignment settings
+crop_box_size: 300  # Size of the crop box (pixels) centered between head and tail
+confidence_threshold: 0.5
+min_vector_px: 5.0
+enable_rotation: true
+ema_center_alpha: 0.4
+ema_angle_alpha: 0.4
+hold_frames: 5
+border_mode: replicate  # replicate | reflect | constant

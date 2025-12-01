@@ -1,0 +1,11 @@
+
+# pixi environments
+.pixi
+*.egg-info
+work
+clips
+clips5
+.conda
+.snakemake
+*.pyc
+__pycache__/

@@ -1,0 +1,12 @@
+[workspace]
+authors = ["Wytamma Wirth <wytamma.wirth@me.com>"]
+channels = ["conda-forge", "bioconda"]
+name = "frogrid"
+platforms = ["linux-64"]
+version = "0.1.0"
+
+[tasks]
+
+[dependencies]
+snk = ">=0.31.1,<0.32"
+pandas = ">=2.3.1,<3"
